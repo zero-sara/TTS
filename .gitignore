@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Gradio 缓存
+.gradio/
+
+# 音频文件
+*.mp3
+*.wav
+
+# 测试和本地脚本
+VS_TTS/tts/check_voices.py
+VS_TTS/tts/tts_local.py
+VS_TTS/tts/tts_test.py
+
+# 旧的 README（大仓库下暂不放置）
+VS_TTS/README.md
+
+# 系统文件
+.DS_Store
+Thumbs.db

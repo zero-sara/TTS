@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Gradio 缓存
+.gradio/
+
+# 所有音频文件
+*.mp3
+*.wav
+
+# 不想上传的测试脚本
+check_voices.py
+tts_test.py
+tts_local.py
+
+# 系统文件
+.DS_Store
+Thumbs.db
